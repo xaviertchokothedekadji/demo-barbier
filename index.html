@@ -11,77 +11,91 @@
     <nav>
         <div class="logo">Barbier Saint-Laurent</div>
         <div class="nav-links">
-            <a href="#services">Services</a>
-            <a href="#faq">FAQ</a>
-            <a href="#contact">Contact</a>
+            <a href="#services" data-fr="Services" data-en="Services">Services</a>
+            <a href="#faq" data-fr="FAQ" data-en="FAQ">FAQ</a>
+            <a href="#contact" data-fr="Contact" data-en="Contact">Contact</a>
+            <button id="lang-btn" onclick="toggleLang()">EN</button>
         </div>
     </nav>
 
     <header>
         <div class="header-content">
-            <h1>L'art de la coupe classique</h1>
-            <p>Coupes de précision & taille de barbe au cœur de Montréal</p>
-            <a href="tel:5145550199" class="btn">Appeler : (514) 555-0199</a>
+            <h1 data-fr="L'art de la coupe classique" data-en="The Art of the Classic Cut">L'art de la coupe classique</h1>
+            <p data-fr="Coupes de précision & taille de barbe au cœur de Montréal" data-en="Precision haircuts & beard trims in the heart of Montreal">Coupes de précision & taille de barbe au cœur de Montréal</p>
+            <a href="tel:5145550199" class="btn" data-fr="Appeler : (514) 555-0199" data-en="Call now: (514) 555-0199">Appeler : (514) 555-0199</a>
         </div>
     </header>
 
     <section id="services">
-        <h2>Nos Services</h2>
+        <h2 data-fr="Nos Services" data-en="Our Services">Nos Services</h2>
         <div class="service-item">
-            <span>Coupe Homme</span>
+            <span data-fr="Coupe Homme" data-en="Men's Haircut">Coupe Homme</span>
             <span>30 $</span>
         </div>
         <div class="service-item">
-            <span>Taille de Barbe</span>
+            <span data-fr="Taille de Barbe" data-en="Beard Trim">Taille de Barbe</span>
             <span>20 $</span>
         </div>
         <div class="service-item">
-            <span>Coupe + Barbe</span>
+            <span data-fr="Coupe + Barbe" data-en="Haircut + Beard">Coupe + Barbe</span>
             <span>45 $</span>
         </div>
         <div class="service-item">
-            <span>Coupe Étudiant (avec carte)</span>
+            <span data-fr="Coupe Étudiant (avec carte)" data-en="Student Cut (with ID)">Coupe Étudiant (avec carte)</span>
             <span>25 $</span>
         </div>
     </section>
 
     <section id="faq">
-        <h2>Questions Fréquentes (FAQ)</h2>
+        <h2 data-fr="Questions Fréquentes (FAQ)" data-en="Frequently Asked Questions (FAQ)">Questions Fréquentes (FAQ)</h2>
         <details>
-            <summary>Acceptez-vous les clients sans rendez-vous ?</summary>
-            <p>Oui, nous acceptons les clients sans rendez-vous selon la disponibilité, mais nous recommandons d'appeler avant de passer.</p>
+            <summary data-fr="Acceptez-vous les clients sans rendez-vous ?" data-en="Do you accept walk-ins?">Acceptez-vous les clients sans rendez-vous ?</summary>
+            <p data-fr="Oui, nous acceptons les clients sans rendez-vous selon la disponibilité, mais nous recommandons d'appeler avant de passer." data-en="Yes, we accept walk-ins based on availability, though we recommend calling ahead.">Oui, nous acceptons les clients sans rendez-vous selon la disponibilité, mais nous recommandons d'appeler avant de passer.</p>
         </details>
         <details>
-            <summary>Quels modes de paiement acceptez-vous ?</summary>
-            <p>Nous acceptons l'argent comptant, Interac, ainsi que les cartes de crédit Visa et Mastercard.</p>
+            <summary data-fr="Quels modes de paiement acceptez-vous ?" data-en="What payment methods do you accept?">Quels modes de paiement acceptez-vous ?</summary>
+            <p data-fr="Nous acceptons l'argent comptant, Interac, ainsi que les cartes de crédit Visa et Mastercard." data-en="We accept cash, Interac, as well as Visa and Mastercard credit cards.">Nous acceptons l'argent comptant, Interac, ainsi que les cartes de crédit Visa et Mastercard.</p>
         </details>
         <details>
-            <summary>Y a-t-il du stationnement près du salon ?</summary>
-            <p>Oui, plusieurs places avec parcomètre sont disponibles directement sur le boulevard Saint-Laurent et les rues avoisinantes.</p>
+            <summary data-fr="Y a-t-il du stationnement près du salon ?" data-en="Is there parking near the shop?">Y a-t-il du stationnement près du salon ?</summary>
+            <p data-fr="Oui, plusieurs places avec parcomètre sont disponibles directement sur le boulevard Saint-Laurent et les rues avoisinantes." data-en="Yes, metered street parking is available directly on Saint-Laurent Boulevard and nearby streets.">Oui, plusieurs places avec parcomètre sont disponibles directement sur le boulevard Saint-Laurent et les rues avoisinantes.</p>
         </details>
     </section>
 
     <section id="contact">
-        <h2>Contact & Horaires</h2>
+        <h2 data-fr="Contact & Horaires" data-en="Contact & Hours">Contact & Horaires</h2>
         <div class="contact-grid">
             <div>
-                <h3>Nous trouver</h3>
-                <p><strong>Adresse :</strong> 4200 Boulevard Saint-Laurent, Montréal, QC</p>
-                <p><strong>Téléphone :</strong> <a href="tel:5145550199">(514) 555-0199</a></p>
-                <p><strong>Courriel :</strong> info@barbiersaintlaurent.ca</p>
+                <h3 data-fr="Nous trouver" data-en="Find Us">Nous trouver</h3>
+                <p><strong data-fr="Adresse :" data-en="Address:">Adresse :</strong> 4200 Boulevard Saint-Laurent, Montréal, QC</p>
+                <p><strong data-fr="Téléphone :" data-en="Phone:">Téléphone :</strong> <a href="tel:5145550199">(514) 555-0199</a></p>
+                <p><strong data-fr="Courriel :" data-en="Email:">Courriel :</strong> info@barbiersaintlaurent.ca</p>
             </div>
             <div>
-                <h3>Heures d'ouverture</h3>
-                <p><strong>Mardi - Vendredi :</strong> 10h00 - 19h00</p>
-                <p><strong>Samedi :</strong> 9h00 - 17h00</p>
-                <p><strong>Dimanche & Lundi :</strong> Fermé</p>
+                <h3 data-fr="Heures d'ouverture" data-en="Opening Hours">Heures d'ouverture</h3>
+                <p><strong data-fr="Mardi - Vendredi :" data-en="Tuesday - Friday:">Mardi - Vendredi :</strong> 10h00 - 19h00</p>
+                <p><strong data-fr="Samedi :" data-en="Saturday:">Samedi :</strong> 9h00 - 17h00</p>
+                <p><strong data-fr="Dimanche & Lundi :" data-en="Sunday & Monday:">Dimanche & Lundi :</strong> <span data-fr="Fermé" data-en="Closed">Fermé</span></p>
             </div>
         </div>
     </section>
 
     <footer>
-        <p>© 2026 Barbier Saint-Laurent - Montréal, QC</p>
+        <p data-fr="© 2026 Barbier Saint-Laurent - Montréal, QC" data-en="© 2026 Barbier Saint-Laurent - Montreal, QC">© 2026 Barbier Saint-Laurent - Montréal, QC</p>
     </footer>
+
+    <script>
+        let currentLang = 'fr';
+
+        function toggleLang() {
+            currentLang = currentLang === 'fr' ? 'en' : 'fr';
+            document.getElementById('lang-btn').textContent = currentLang === 'fr' ? 'EN' : 'FR';
+            
+            document.querySelectorAll('[data-fr]').forEach(el => {
+                el.textContent = el.getAttribute('data-' + currentLang);
+            });
+        }
+    </script>
 
 </body>
 </html>

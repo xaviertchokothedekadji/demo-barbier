@@ -168,4 +168,22 @@ footer {
     header h1 {
         font-size: 2.1rem;
     }
+    /* Bouton de langue FR/EN */
+#lang-btn {
+    background-color: transparent;
+    color: #d4a373;
+    border: 1px solid #d4a373;
+    padding: 5px 10px;
+    margin-left: 20px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+#lang-btn:hover {
+    background-color: #d4a373;
+    color: #111;
+}
+
 }
